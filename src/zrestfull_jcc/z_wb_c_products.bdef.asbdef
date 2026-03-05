@@ -1,0 +1,9 @@
+projection;
+
+
+define behavior for Z_WB_C_PRODUCTS alias Products
+{
+  use create;
+  use update;
+  use delete;
+}

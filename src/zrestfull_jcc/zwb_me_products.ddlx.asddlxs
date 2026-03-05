@@ -1,0 +1,40 @@
+@Metadata.layer: #CORE
+@UI: { headerInfo: { typeName : 'Product',
+                     typeNamePlural: 'Products',
+                     title: { type : #STANDARD,
+                              label: 'Products',
+                              value: 'Name' } } }
+annotate view Z_WB_C_PRODUCTS with
+{
+  @UI.hidden: true
+  ProductNumber;
+  @UI.facet: [{ id : 'Products',
+                purpose: #STANDARD,
+                type: #IDENTIFICATION_REFERENCE,
+                label: 'Product' }]
+  @UI: { lineItem: [ { position: 10, label: 'Name', importance: #HIGH } ],
+         identification: [{ position: 10, label: 'Name' }] }
+  Name;
+  @UI: { lineItem: [ { position: 20, label: 'Description', importance: #MEDIUM } ],
+       identification: [{ position: 20, label: 'Description' }] }
+  Description;
+  @UI: { lineItem: [ { position: 30, label: 'Stock', importance: #HIGH } ],
+     identification: [{ position: 30, label: 'Stock' }] }
+  Stock;
+  @UI: { lineItem: [ { position: 40, label: 'Price', importance: #HIGH } ],
+     identification: [{ position: 40, label: 'Price' }] }
+  Price;
+  @UI: { lineItem: [ { position: 50, label: 'Currency Code', importance: #HIGH } ],
+    identification: [{ position: 50, label: 'Currency Code' }] }
+  CurrencyCode;
+  @UI: { lineItem: [ { position: 60, label: 'Manufacturer', importance: #LOW } ],
+    identification: [{ position: 60, label: 'Manufacturer' }] }
+  Manufacturer;
+  @UI: { lineItem: [ { position: 70, label: 'Category', importance: #MEDIUM } ],
+    identification: [{ position: 70, label: 'Category' }] }
+  Category;
+  @UI: { lineItem: [ { position: 80, label: 'Data Registry', importance: #MEDIUM } ],
+    identification: [{ position: 80, label: 'Data Registy' }] }
+  DataRegistry;
+
+}

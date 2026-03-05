@@ -1,0 +1,28 @@
+managed; //implementation in class zbp_wb_i_products unique;
+
+define behavior for zwb_i_products alias Products
+persistent table zproduct_jcc
+lock master
+//authorization master ( instance )
+//etag master <field_name>
+{
+  //create ( authorization : global );
+  field ( readonly, numbering : managed ) PNumber;
+  create;
+  update;
+  delete;
+
+  mapping for zproduct_jcc
+    {
+      PNumber      = p_number;
+      Name         = name;
+      Description  = description;
+      Stock        = stock;
+      Price        = price;
+      CurrencyCode = currency_code;
+      Manufacturer = manufacturer;
+      Category     = category;
+      RegDate      = reg_date;
+    }
+
+}

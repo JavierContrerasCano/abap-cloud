@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Definition Products'
+define service Zwb_sd_products {
+  expose Z_WB_C_PRODUCTS as Products;
+}
